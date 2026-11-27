@@ -1,0 +1,5 @@
+homepage: "https://efekto.ai"
+documentation: "https://github.com/lemon807/efekto-gtm-template#readme"
+versions:
+  - sha: aa5d63cbfc5b1eb9c31e5f9dd5d0ded6cd059a25
+    changeNotes: Initial release - Meta Pixel (PageView) and Efekto automatic Lead, Contact and Schedule events.
